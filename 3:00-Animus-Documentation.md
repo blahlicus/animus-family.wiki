@@ -23,7 +23,7 @@ File containing all the major functions and variables for core animus functions.
 
 Its member fields are as follows
 
-|Member Name|Data Type|Description|
+| Member Name | Data Type | Description |
 ---------
-|keyLayer|int|indicates the currently selected layer|
-|tempLayer|int|indicates the currently selected layer and takes into consideration of temporary layer switches such as FN|
+| keyLayer | int | indicates the currently selected layer |
+| tempLayer | int | indicates the currently selected layer and takes into consideration of temporary layer switches such as FN |
