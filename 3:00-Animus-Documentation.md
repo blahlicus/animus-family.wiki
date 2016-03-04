@@ -78,3 +78,35 @@ Resides in animus_main.ino
 This function is called when a physical key is released or if it is called by an outside function.
 
 For more details look at 3.13: void pressKey.
+
+### 3.15: void releaseAllKey()
+
+Resides in animus_main.ino.
+
+This function releases all keys on the HID keyboard device, for more detail, check out documentation on AnimusKeyboard.cpp.
+
+### 3.16: void switchLayer(boolean increment)
+
+Resides in animus_main.ino.
+
+This function increases or decreases `keyLayer` by 1, if `increment` is true that `keyLayer` is increased. if `keyLayer` is already at the maximum value, then it cycles back to the lowest possible value.
+
+### 3.17: void rotateLayers(byte val)
+
+Resides in animus_main.ino
+
+This function increments `keyLayer`'s value by 1 every time it is called. if `keyLayer` is larger than `val` then `keyLayer` is set back to the lowest possible value.
+
+### 3.18: void resetPins()
+
+Resides in animus_main.ino.
+
+This function correctly prepares the physical pins on the atmega32u4 in preparation for matrix scanning.
+
+This is only called once during startup or when a physical reset is needed.
+
+### 3.19: void keyScan()
+
+Resides in animus_main.ino.
+
+This function scans the physical pins (as the keyboard matrix) and updates each physical key information to keyState[][].
