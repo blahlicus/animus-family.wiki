@@ -32,3 +32,49 @@ Its member fields are as follows
 | IS_MASTER | boolean | indicates whether the current device is the master device in the case of split keyboard implementation |
 | pressedKey | boolean | indicates whether a key has been pressed since the last clock cycle, used by spaceFN |
 | baudRate | int | indicates the serial port baud |
+
+### 3.11: void setup()
+
+Resides in animus_main.ino.
+
+Arduino default method that runs once during device startup.
+
+void modStartup() is called here.
+
+### 3.12: void loop()
+
+Resides in animus_main.ino.
+
+Arduino default method that runs once every cycle.
+
+Contains an asynchronous portion utilising the `checkMillis()` method, everything within `checkMillis()` is ran once per `checkMillis()` cycle (usually 10ms, check documentation on `checkMillis()` for more detail) and everything else is ran at full speed, this is useful for speed critical applications such as split keyboard communication.
+
+`void modLoop()` is called here.
+
+### 3.13: void pressKey(char val, byte type)
+
+Resides in animus_main.ino
+
+This function is called when a physical key is pressed or if it is called by an outside function.
+
+`char val` and `byte type` contains the information needed to perform certain actions ranging from sending a keystroke to the host computer to switching layers on the keyboard.
+
+`char val` is the value of the key to send and `byte type` contains the type information of the key, the table below contains all default key types and their behaviour.
+
+| Type value | Name | Behaviour | Example |
+|---|---|---|---|
+| 0 | Keystroke | Sends a `char` with ASCII code `val` to the host computer | pressKey(97, 0) types 'a' on the host computer |
+| 1 | FN key | Temporarily switches the current layer to layer `val` whilst the key is held down| presskey (1, 1) switches the current layer to 1 |
+| 2 | spaceFN key | Temporarily switches the current layer to layer `val`, outputs a space character if no keys are pressed whilst the key is held down | presskey (1, 2) switches the current layer to 1 |
+| 3 | Layer switch | `val` 0 or 1 lowers or increases the current layer by 1, any other value calls `rotateLayers(val)` | pressKey(1, 3) increases current layer by 1 |
+| 5 | toggleFN key | Temporarily switches the current layer to layer `val`, behaves like a toggle button| presskey (1, 5) switches the current layer to 1 |
+
+`void modKeyDown(val, type)` is called here, a lot of key types that are not in the core animus driver exists (such as media keys, NKRO toggles, etc) check out their respective mod documentation for more information.
+
+### 3.14: void releaseKey(char val, byte type)
+
+Resides in animus_main.ino
+
+This function is called when a physical key is released or if it is called by an outside function.
+
+For more details look at 3.13: void pressKey.
