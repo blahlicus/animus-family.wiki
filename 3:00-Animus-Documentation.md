@@ -3,16 +3,16 @@
 This page contains technical documentation for each file and method within the core Animus driver.
 
 ### Contents
-3.10: animus_main.ino
-3.11: void setup()
-3.12: void loop()
-3.13: void pressKey(char val, byte type)
-3.14: void releaseKey(char val, byte type)
-3.15: void releaseAllKey()
-3.16: void switchLayer(boolean increment)
-3.17: void rotateLayers(byte val)
-3.18: void resetPins()
-3.19: void keyScan()
+3.10: animus_main.ino  
+3.11: void setup()  
+3.12: void loop()  
+3.13: void pressKey(char val, byte type)  
+3.14: void releaseKey(char val, byte type)  
+3.15: void releaseAllKey()  
+3.16: void switchLayer(boolean increment)  
+3.17: void rotateLayers(byte val)  
+3.18: void resetPins()  
+3.19: void keyScan()  
 
 
 
