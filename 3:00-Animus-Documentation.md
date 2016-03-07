@@ -95,7 +95,7 @@ This function increases or decreases `keyLayer` by 1, if `increment` is true tha
 
 Resides in animus_main.ino
 
-This function increments `keyLayer`'s value by 1 every time it is called. if `keyLayer` is larger than `val` then `keyLayer` is set back to the lowest possible value.
+This function rotates through the set of layer numbers encoded as a bitfield in `val`. The 8 bits in `val` allow for any combination of layers 0--7. For example, if bits 0, 1, and 7 are set to 1 (i.e., `val = 0x83`), then this function will advance through the sequence of layers 0, 1, 7, 0, 1, 7, ...
 
 ### 3.18: void resetPins()
 
