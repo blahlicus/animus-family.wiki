@@ -10,6 +10,7 @@ This is an Arduino based firmware for use by devices compatible with the Arduino
 * up to 256 FN layers limited by EEPROM
 * up to 256 layers limited by EEPROM
 * FN keys, spaceFN, toggleFN
+* default combo keys (shift+??/ctrl+??/altgr+??)
 * media keys
 * serial communication (for editing layout, layers, name, etc)
 * device embedded unique id
