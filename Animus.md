@@ -12,7 +12,7 @@ none
 
 ## Functions
 ### Private
-void [MillisLoop(void)](#void-MillisLoop(void/))
+void [MillisLoop(void)](#void-MillisLoop(void))
 
 
 
