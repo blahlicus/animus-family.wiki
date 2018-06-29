@@ -15,7 +15,7 @@ The firmware starts at `Animus` where a typical startup section and a while loop
 `PersisMem` handles persistent data manipulation, in the case of the Atmega32u4, it handles, the EEPROM.
 
 ## Contents
-* Animus
+* [Animus](https://github.com/blahlicus/animus-family/wiki/Animus)
 * AnimusKeyboard
 * AnimusMedia
 * ArduinoKeyboard
