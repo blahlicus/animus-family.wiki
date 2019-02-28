@@ -5,7 +5,7 @@
 ### Taking a backup of the factory settings
 
 If you have a diverge 4 then flashing the keyboard resets all of the factory settings
-and might render your keyboard unusable after a flash. As such you might want to take a backup.
+and might render your keyboard unusable. As such you might want to take a backup.
 Having old states is also super convenient if you plan on working with the source.
 
 ```bash
