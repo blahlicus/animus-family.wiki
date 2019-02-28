@@ -19,7 +19,7 @@ To restore the settings
 ```bash
 stty -F /dev/ttyACM0 cs8 19200 ignbrk -brkint -imaxbel -opost -onlcr -isig -icanon -iexten -echo -echoe -echok -echoctl -echoke noflsh -ixon -crtscts
 printf '\0\1\2\3\1' > /dev/ttyACM0
-dd if=out.bin of=backup bs=1 count=5120
+dd if=backup of=/dev/ttyAMC0 bs=1 count=5120
 ```
 
 
