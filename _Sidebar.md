@@ -11,4 +11,4 @@
   * [3.70: serial.ino](https://github.com/blahlicus/animus-family/wiki/3.70:-serial.ino)
   * [3.80: AnimusKeyboard.cpp](#TODO)  
   * [3.90: AnimusKeyboard.h](#TODO)  
-
+* [**4.00: Animus 3**](https://github.com/blahlicus/animus-family/wiki/Animus-3)
