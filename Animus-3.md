@@ -39,7 +39,7 @@ arduino-cli -b "arduino:samd:arduino_zero_native" compile .
 # Flash the keyboard
 # The port may be different on your platform
 # If you have a split keyboard, repeat this step for both halves
-arduino-cli -b "arduino:samd:arduino_zero_native" -p "/dev/ttyACM*" upload .
+arduino-cli -b "arduino:samd:arduino_zero_native" -p "/dev/ttyACM0" upload .
 ```
 
 
