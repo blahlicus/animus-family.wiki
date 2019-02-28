@@ -8,6 +8,9 @@ If you have a diverge 4 then flashing the keyboard resets all of the factory set
 and might render your keyboard unusable. As such you might want to take a backup.
 Having old states is also super convenient if you plan on working with the source.
 
+
+The state of the keyboard consists of things like pin numbers, keyboard layout and refresh rate, and is separate to the firmware.
+
 ```bash
 stty -F /dev/ttyACM0 cs8 19200 ignbrk -brkint -imaxbel -opost -onlcr -isig -icanon -iexten -echo -echoe -echok -echoctl -echoke noflsh -ixon -crtscts
 dd if=/dev/ttyACM0 of=backup bs=1 count=5120 &
